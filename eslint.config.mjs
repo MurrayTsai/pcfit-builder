@@ -17,6 +17,7 @@ const eslintConfig = [
       "out/**",
       "next-env.d.ts",
       "public/**",
+      "release/**",
     ],
   },
   ...compat.extends("next/core-web-vitals", "next/typescript"),
