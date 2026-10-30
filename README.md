@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-打开 http://localhost:3000 即可体验完整流程。
+
 
 ## 检查命令
 
